@@ -1,6 +1,6 @@
 # OncoMind — AI-driven Cancer Analysis Starter
 
-![title](Images/chatgpt_concept_art.png)
+![title](Images/OncoMindCover.png)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4)
 ![React](https://img.shields.io/badge/React-18.x-61DAFB)
@@ -30,7 +30,7 @@ OncoMind is an AI driven cancer analysis platform, it's purpose is complex but m
 - 📘 Patient awareness & educational guides (non-diagnostic)
 
 In this project, we will use scientific research data on cancer and AI models fine tuned or specifically trained with this research in an integrated way to perform many tasks such as the production of personalized cancer drugs in a highly experimental way, modules that optimize the treatment process on behalf of doctors, and visualizing tumor and CT images in 3D and using them in the treatment process.
-And lastly we will provide awareness guides for our precious patients 
+And lastly we will provide awareness guides for our precious patients
 
 
 ---
@@ -190,7 +190,7 @@ Run with:
 ```bash
 python torch_to_onnx.py --model MODEL_PATH\<model_name>.pt --output OUTPUT_PATH\<model_name>.onnx
 ```
-### cn3 to PDB format 
+### cn3 to PDB format
 
 #### cn3_to_pdb.py
 
