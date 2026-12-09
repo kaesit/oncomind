@@ -18,3 +18,4 @@ bson = "2.15.0"
 thiserror = "2.0.0"
 
 dotenvy = "0.15"
+axum = "0.8.9"
