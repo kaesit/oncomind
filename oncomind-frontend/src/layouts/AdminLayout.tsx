@@ -113,8 +113,8 @@ export default function AdminLayout() {
         <div className="om-profile">
           <div className="om-avatar">{imageOk ? <img src={doctorImage} alt="Dr" /> : initials}</div>
           <div style={{ minWidth: 0 }}>
-            <div className="om-profile-name">Dr. {doctorName}</div>
-            <div className="om-profile-role">{specialization}</div>
+            <div className="om-profile-name">{doctorName}</div>
+            <div className="om-profile-role"> Specialization: {specialization}</div>
           </div>
         </div>
 
