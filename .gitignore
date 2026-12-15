@@ -1,5 +1,15 @@
 # === IDE & Editors ===
+# === IDE & Editors ===
 .vscode/
+.idea/
+.claude/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# === Python / Machine Learning ===
 .idea/
 .claude/
 *.suo
@@ -12,11 +22,30 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.py[cod]
+*$py.class
 .venv/
 env/
 venv/
 ENV/
+env/
+venv/
+ENV/
 .pytest_cache/
+.ipynb_checkpoints/
+old_app.py
+
+# ML Models & Data
+*.pt
+*.onnx
+*.ipynb
+*.zip
+Cancer detection.v3i.yolov11/
+cancer_cell_healthy_unhealthy/
+cancer_cell_healthy_unhealthy2/
+cancer_cell_healthy_unhealthy_fixed/
+
+# === Node.js ===
 .ipynb_checkpoints/
 old_app.py
 
@@ -49,5 +78,6 @@ planning/
 # Projedeki diğer bin ve obj klasörlerini tamamen gizle
 OncoMind.Api/bin/
 OncoMind.Api/obj/
+Oncomind-Api-Rust/
 oncomind-ml/-
 oncomind-ml/assets/obj/
