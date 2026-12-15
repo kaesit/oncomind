@@ -156,7 +156,7 @@ ADMET prediction mapped onto the body: pick a drug candidate or paste a SMILES s
 ![toxicity analysis](Images/toxicity_analysis.png)
 
 Test run with a generated drug candidate, the heart is flagged by the hERG (cardiac toxicity) prediction:
-![toxicity analysis test run](Images/toxicity_analysis_test_run.png)
+![toxicity analysis test run](Images/toxicity_analysis_test_results.png)
 
 ### Patients Page
 Patients assigned to the signed-in doctor, with search, filters and patient registration.
